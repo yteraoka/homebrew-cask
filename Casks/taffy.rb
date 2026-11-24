@@ -1,6 +1,6 @@
 cask "taffy" do
-  version "0.2.1"
-  sha256 "8317af0da9478050c936605b2c7fac390fc4231f80f41e5fc81df5f7aa3bcc2e"
+  version "0.3.0"
+  sha256 "999ec6fefe892d2b187c78a7db5f35c4952d0c4a91935fadaab8f309b3ae05af"
 
   url "https://github.com/yteraoka/taffy/releases/download/v#{version}/Taffy-#{version}-macos-universal.zip"
   name "Taffy"
