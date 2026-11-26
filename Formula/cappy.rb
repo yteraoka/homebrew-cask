@@ -1,8 +1,8 @@
 class Cappy < Formula
   desc "Record meeting audio and mic as separate tracks, then transcribe and summarize"
   homepage "https://github.com/yteraoka/cappy"
-  url "https://github.com/yteraoka/cappy/releases/download/v0.12.0/cappy-0.12.0-macos-arm64.zip"
-  sha256 "25bd6c6360f112c1e6606dab79c5ed044a6f0f1570319aadb03bebb6419a956d"
+  url "https://github.com/yteraoka/cappy/releases/download/v0.13.0/cappy-0.13.0-macos-arm64.zip"
+  sha256 "49303b812d46c16119b95218aa08a55ba77a48993e4a04ee16be4e07cc311ed4"
   license "MIT"
 
   depends_on arch: :arm64
