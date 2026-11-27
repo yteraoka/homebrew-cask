@@ -1,6 +1,6 @@
 cask "taffy" do
-  version "0.3.0"
-  sha256 "999ec6fefe892d2b187c78a7db5f35c4952d0c4a91935fadaab8f309b3ae05af"
+  version "0.4.0"
+  sha256 "2ed392c74de893eacb81f8ef1f0cdec7a1b574a1f594be625cd68701063d15c9"
 
   url "https://github.com/yteraoka/taffy/releases/download/v#{version}/Taffy-#{version}-macos-universal.zip"
   name "Taffy"
@@ -14,13 +14,6 @@ cask "taffy" do
   depends_on macos: :ventura
 
   app "Taffy.app"
-
-  # ad-hoc 署名で公証していないため、quarantine 属性を外して Gatekeeper に止められないようにする
-  postflight_steps do
-    run "/usr/bin/xattr",
-        args:         ["-dr", "com.apple.quarantine", "{{appdir}}/Taffy.app"],
-        must_succeed: false
-  end
 
   uninstall quit: "com.github.yteraoka.taffy"
 
