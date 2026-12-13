@@ -1,8 +1,8 @@
 class Cappy < Formula
   desc "Record meeting audio and mic as separate tracks, then transcribe and summarize"
   homepage "https://github.com/yteraoka/cappy"
-  url "https://github.com/yteraoka/cappy/releases/download/v0.13.0/cappy-0.13.0-macos-arm64.zip"
-  sha256 "49303b812d46c16119b95218aa08a55ba77a48993e4a04ee16be4e07cc311ed4"
+  url "https://github.com/yteraoka/cappy/releases/download/v0.14.0/cappy-0.14.0-macos-arm64.zip"
+  sha256 "ccc95e39b8162d67fe81dcaf8e04de7f1d964448be63a47ed00432abffc639e8"
   license "MIT"
 
   depends_on arch: :arm64
@@ -18,7 +18,7 @@ class Cappy < Formula
     <<~EOS
       The first recording asks the terminal app you run cappy from for
       the "System Audio Recording" and "Microphone" permissions.
-      Run `cappy init` to create the config file interactively, and
+      Run `cappy config edit` to create the config file on a full screen, and
       `cappy doctor` to check permissions, authentication and settings.
       Set CAPPY_LANG=ja to show messages in Japanese.
     EOS

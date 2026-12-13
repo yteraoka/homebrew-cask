@@ -1,8 +1,8 @@
 class Gcappy < Formula
   desc "Menu bar app for cappy: record meetings, then transcribe and summarize them"
   homepage "https://github.com/yteraoka/cappy"
-  url "https://github.com/yteraoka/cappy/releases/download/v0.13.0/gcappy-0.13.0-macos-arm64.zip"
-  sha256 "7dd9a815b2542c7cc942805f80a94c20fc30b59cf5ea0be1c6b962a86e669c83"
+  url "https://github.com/yteraoka/cappy/releases/download/v0.14.0/gcappy-0.14.0-macos-arm64.zip"
+  sha256 "8d8ed083881369f8d049eac17f54ed77c7e0c39162a0681c611edeea2f2a7d27"
   license "MIT"
 
   depends_on arch: :arm64
@@ -34,7 +34,7 @@ class Gcappy < Formula
       Use "Launch at Login" in the gcappy menu to start it automatically.
       The first recording asks gcappy for the "System Audio Recording" and
       "Microphone" permissions.
-      Create the config file with `cappy init` (or "Run cappy init in Terminal..."
+      Create the config file with `cappy config edit` (or "Run cappy config edit in Terminal..."
       in the menu) if you have not yet.
     EOS
   end
